@@ -11,3 +11,15 @@ It can also be used in tables as value of a lookup field. If this is done, then 
 
 # Default Values
 Whenever a new record is created, you can supply some default values so that you don't need to enter the same values every time you create a record. You do that by specifying the value in the DefaultData.xml file. See the example project for an example of that file.
+
+# Targets
+Targets are specified via SpecFlow tags. When you setup your own project, make sure to include the Targets and the DeploymentTransformations from the Default.srprofile file in the sample project. The following tags are included by default: API, Chrome, Edge, Firefox and IE. These tags will specify the execution method.
+
+# Commands & UI Testing
+Every step will execute 1 or more commands. There are 3 types of commands. Below is specified how they behave.
+
+| Command | API Testing | UI Testing
+| ------- | ------- | ------- |
+| APIOnlyCommand | Runs via API | Runs via API |
+| BrowserCommand | Runs via API | Runs via UI |
+| BrowserOnlyCommand | Exception | Runs via UI | 
