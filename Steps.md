@@ -1,5 +1,5 @@
 # Introduction
-Many steps will use the 'alias' parameter. For more info regarding that topic, see [Aliases](Writing-Features#aliases)
+Below there is a specification of all steps that are available in this project. See [Writing Features](Writing-Features) for information how to write feature files.
 
 # General Steps
 
