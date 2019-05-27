@@ -12,7 +12,8 @@ It can also be used in tables as value of a lookup field. If this is done, then 
 # Default Values
 Whenever a new record is created, you can supply some default values so that you don't need to enter the same values every time you create a record. 
 
-`<defaultdata>    <entity name="account">
+`<defaultdata>
+    <entity name="account">
           <field name="name">test</field>    
        </entity>    
     </defaultdata>`
