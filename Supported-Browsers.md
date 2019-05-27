@@ -1,0 +1,1 @@
+Browser support is based on the EasyRepro package (https://github.com/Microsoft/EasyRepro). Read their site for more information.
