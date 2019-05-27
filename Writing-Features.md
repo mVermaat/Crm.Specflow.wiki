@@ -23,3 +23,8 @@ Every step will execute 1 or more commands. There are 3 types of commands. Below
 | APIOnlyCommand | Runs via API | Runs via API |
 | BrowserCommand | Runs via API | Runs via UI |
 | BrowserOnlyCommand | Exception | Runs via UI | 
+
+# Using Display Names vs Logical Name
+In steps that refer to arributes, you can use Display Names instead of logical names. This will make your test scenarios more readable. There are a couple of limitations and considerations. 
+
+First of all it will look at the display names of the language code that is specified in the app.config. It is also possible that an entity has multiple fields with the same display names, in that case you have to use the logical name. Finally it uses the display name of the field as configured on the entity customizations and not the custom label of the field on the form. 
