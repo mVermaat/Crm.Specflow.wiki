@@ -10,10 +10,4 @@ In all steps after that within the same scenario, you can use this alias to refe
 It can also be used in tables as value of a lookup field. If this is done, then the test will not query CRM, instead it uses the record found in the alias cache.
 
 # Default Values
-Whenever a new record is created, you can supply some default values so that you don't need to enter the same values every time you create a record. 
-
-`<defaultdata>
-    <entity name="account">
-          <field name="name">test</field>    
-       </entity>    
-    </defaultdata>`
+Whenever a new record is created, you can supply some default values so that you don't need to enter the same values every time you create a record. You do that by specifying the value in the DefaultData.xml file. See the example project for an example of that file.
