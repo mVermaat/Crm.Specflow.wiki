@@ -67,3 +67,39 @@ Assertion that exactly 1 records exists that matches the specified table. Use th
 
 ### an {entityName} named {alias} exists with the following values
 Same as step above. Added for grammar purposes.
+
+# Lead Steps
+
+## When
+
+### {alias} is qualified to a
+Qualifies a lead. Creates a contact, account and/or opportunity. You can specify the types to create via a table like below.
+
+| Account | Contact | Opportunity |
+|------|------|------|
+| true/false | true/false | true/false | 
+
+# Quote Steps
+
+## When 
+
+### the quote {alias} is activated
+Activates the quote with the specified alias
+
+### {quoteAlias} is converted to a sales order named {orderAlias}
+Specified alias (quoteAlias) is converted to a sales order. The resulting salesorder gets the alias 'orderAlias'.
+
+### {quoteAlias} is activated and converted to a sales order named {orderAlias}
+Combination of the above two steps.
+
+# UI Steps
+Below steps only work via the User Interface. If attempted to run these steps via the API, then an exception will be thrown
+
+## Then
+
+### {alias}'s form has the following visbility
+Checks the visibility of fields on the form of the specified alias. You can specify the form like below. Both Display and logicalnames are supported for this step.
+
+| Property | Visible |
+| -------- | -------- |
+| fieldname | true/false |
