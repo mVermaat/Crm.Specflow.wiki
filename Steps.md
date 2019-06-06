@@ -92,6 +92,12 @@ Specified alias (quoteAlias) is converted to a sales order. The resulting saleso
 ### {quoteAlias} is activated and converted to a sales order named {orderAlias}
 Combination of the above two steps.
 
+### {subordindateAlias} is fully merged into {targetAlias}
+Merge one record into another using the merge command available on Accounts, Contacts, Leads and Cases. All fields that aren't empty will be pushed to the target record. If you want to use a selection of fields, use the step below.
+
+### The following fields of {subordindateAlias} are fully merged into {targetAlias}
+Merge one record into another using the merge command available on Accounts, Contacts, Leads and Cases. The fields supplied in the table will be pushed to the target. It won't filter out empty fields.
+
 # UI Steps
 Below steps only work via the User Interface. If attempted to run these steps via the API, then an exception will be thrown
 
