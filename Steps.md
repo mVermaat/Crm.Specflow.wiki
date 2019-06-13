@@ -98,14 +98,17 @@ Specified alias (quoteAlias) is converted to a sales order. The resulting saleso
 ### {quoteAlias} is activated and converted to a sales order named {orderAlias}
 Combination of the above two steps.
 
+### {quoteAlias} is revised and its revised quote is named {orderAlias}
+Revises a quote with the specified alias. The new revised quote gets a new alias.
+
 # UI Steps
 Below steps only work via the User Interface. If attempted to run these steps via the API, then an exception will be thrown
 
 ## Then
 
-### {alias}'s form has the following visbility
-Checks the visibility of fields on the form of the specified alias. You can specify the form like below. Both Display and logicalnames are supported for this step.
+### {alias}'s form has the following form state
+Checks the state of fields on the form of the specified alias. You can specify the table like below. Both Display and logicalnames are supported for this step. The following state can be checked: Visiblity, Requirement, Locked. You can check multiple states per field and seperate them with a comma. All the possible values are in the table below.
 
-| Property | Visible |
+| Property | State |
 | -------- | -------- |
-| fieldname | true/false |
+| fieldname | required, optional, recommended, locked, unlocked, visible, invisible |
