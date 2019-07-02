@@ -54,6 +54,9 @@ Merge one record into another using the merge command available on Accounts, Con
 ### The following fields of {subordindateAlias} are fully merged into {targetAlias}
 Merge one record into another using the merge command available on Accounts, Contacts, Leads and Cases. The fields supplied in the table will be pushed to the target. It won't filter out empty fields.
 
+### the following records of type {relatedEntityName} are connected to {alias}
+Connects a set of records to the specified alias. There records are of entity type 'relatedEntityName'. Supply a table with the header 'Value'
+
 ## Then
 
 ### the process stage of {alias} is {stageName}
@@ -73,6 +76,9 @@ Assertion that exactly 1 records exists that matches the specified table. Use th
 
 ### an {entityName} named {alias} exists with the following values
 Same as step above. Added for grammar purposes.
+
+### {alias} has the following connected records of type {relatedEntityName}
+Verifies if a set of records are connected via a NN relationship to the record of the specified alias. There records are of entity type 'relatedEntityName'. Supply a table with the header 'Value'.
 
 # Lead Steps
 
