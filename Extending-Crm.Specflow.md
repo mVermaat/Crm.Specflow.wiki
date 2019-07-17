@@ -1,10 +1,6 @@
 # Introduction
 You can extend this library with your own code if needed. Below are some parts that you can customize with your own project specific requirements
 
-# Important Classes
-
-
-
 # Writing your own steps
 Writing your own steps works the same way as any SpecFlow step. There are however 2 considerations to take into account.
 
