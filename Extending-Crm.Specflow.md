@@ -1,10 +1,30 @@
 # Introduction
 You can extend this library with your own code if needed. Below are some parts that you can customize with your own project specific requirements
 
-## Writing your own steps
+# Important Classes
+
+
+
+# Writing your own steps
 Writing your own steps works the same way as any SpecFlow step. There are however 2 considerations to take into account.
 
-### Use Commands
+## Context Classes
+
+### CrmTestingContext
+Obtain an instance of this class by using dependency injection in your specflow binding class. To do that simply add the CrmTestingContext to the constructor of your class. You will get a seperate instance per scenario.
+
+* CommandProcessor: When executing commands, go through this object. It will make sure your step will be executed correctly.
+* RecordBuilder: Here you can build Entity objects using default values or based on its parent record using attribute mappings
+* RecordCache: All the records that have an alias are stored in this object
+* TableConverter: This object will convert the SpecFlow table at runtime. It changes the display to logical names and allows custom logic. See more information below.
+
+### SeleniumTestingContext
+This object has information used for UI testing only. Here you can get information like the current App or Browser type. Also use this object when you want to obtain the correct browser instance.
+
+### GlobalTestingContext
+This object has global variables that are valid throughout the entire test run. Use this object to get Metadata and the current CRM API connection. 
+
+## Use Commands
 If you write your own steps, it is recommended to create your actions as commands. This way you don't have to worry about checking whether your action should run via the API or via the user interface. There are 3 types of commands (see table below). Each of the commands have two variations. One with and one without return value (like Action and Func). 
 
 | Command | API Testing | UI Testing
@@ -13,7 +33,7 @@ If you write your own steps, it is recommended to create your actions as command
 | BrowserCommand | Runs via API | Runs via UI |
 | BrowserOnlyCommand | Exception | Runs via UI | 
 
-## Modifying the table at runtime
+# Modifying the table at runtime
 
-## Role based implementation
+# Role based implementation
 
