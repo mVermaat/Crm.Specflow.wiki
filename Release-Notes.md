@@ -1,3 +1,7 @@
+# 2.1.28
+
+* Fixed issue the usersettings wern't caches over tests resulting in nullreferenceexceptions when using the settings
+
 # 2.1.27
 
 * When navigating to a record, then it will check for alerts. If it is present, it will accept the alert so it can navigate. 
