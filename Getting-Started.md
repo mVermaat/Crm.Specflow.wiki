@@ -4,4 +4,4 @@ For installation of SpecFlow and basic setup, please read [this](https://specflo
 
 # Default.srprofile
 
-An additional setup step is setting the correct Targets and Transformation in the Default.srprofile. I recommend copy pasting these sections from the [sample project](https://github.com/mVermaat/Crm.Specflow/blob/master/Vermaat.Crm.Specflow.Sample/Default.srprofile)
+An additional setup step is setting the correct Targets and Transformation in the Default.srprofile. I recommend copy pasting the whole file from the [sample project](https://github.com/mVermaat/Crm.Specflow/blob/master/Vermaat.Crm.Specflow.Sample/Default.srprofile). The only element you should keep from your original file is the 'Settings' element with the projectname and projectid. You also need to manually add any additional assemblies in case you have your own assemblies for steps.
