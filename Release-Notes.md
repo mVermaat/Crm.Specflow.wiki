@@ -1,3 +1,7 @@
+# 2.1.27
+
+* When navigating to a record, then it will check for alerts. If it is present, it will accept the alert so it can navigate. 
+
 # 2.1.26
 
 * Implemented processing for DateTime fields in multiple timezones. It is assumed the DateTime that is specified in the test is the local time of the current systemuser. When parsing DateTime objects, it will be adjusted to UTC. When sending DateTimes via the User Interface, the datetime is converted to local time of the user.
