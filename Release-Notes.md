@@ -1,3 +1,7 @@
+# 2.1.29
+
+* Renamed XPath classes to SeleniumSelector
+
 # 2.1.28
 
 * Fixed issue the usersettings wern't caches over tests resulting in nullreferenceexceptions when using the settings
