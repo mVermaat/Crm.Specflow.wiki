@@ -1,6 +1,6 @@
 # 2.1.30
 
-* Added assertion to check for form notifications
+* Added new step that asserts form notifications. You check the message and type of form notification
 * Added additional logging for the WaitForAsyncJobs step
 
 # 2.1.29
