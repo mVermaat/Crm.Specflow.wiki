@@ -1,3 +1,8 @@
+# 2.1.30
+
+* Added assertion to check for form notifications
+* Added additional logging for the WaitForAsyncJobs step
+
 # 2.1.29
 
 * Renamed XPath classes to SeleniumSelector
