@@ -118,3 +118,10 @@ Checks the state of fields on the form of the specified alias. You can specify t
 | Property | State |
 | -------- | -------- |
 | fieldname | required, optional, recommended, locked, unlocked, visible, invisible |
+
+### {alias} has the following form notifications
+Checks if the supplied alias has a set of form notifications. Supply the form notifications like the table below
+
+| Message | Level |
+| ------- | ----- |
+| Here you put the message as displayed in the notification. It isn't case sensitive. | Information, Warning, Error |
