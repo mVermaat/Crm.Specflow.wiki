@@ -1,5 +1,7 @@
-# Examples
+# Adding new feature files
+When you add new feature files, you need to edit a property on the file. Clear the 'Custom Tool' value, else you will get build errors.
 
+# Examples
 You can use the [example project](https://github.com/mVermaat/Crm.Specflow/tree/master/Vermaat.Crm.Specflow.Sample) as a base to write your own features.
 
 # Aliases
