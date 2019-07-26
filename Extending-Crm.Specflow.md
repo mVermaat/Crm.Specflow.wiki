@@ -13,6 +13,7 @@ Obtain an instance of this class by using dependency injection in your specflow 
 * RecordBuilder: Here you can build Entity objects using default values or based on its parent record using attribute mappings
 * RecordCache: All the records that have an alias are stored in this object
 * TableConverter: This object will convert the SpecFlow table at runtime. It changes the display to logical names and allows custom logic. See more information below.
+* Targets: This is the list targets based on your srprofile targets.
 
 ### SeleniumTestingContext
 This object has information used for UI testing only. Here you can get information like the current App or Browser type. Also use this object when you want to obtain the correct browser instance.
