@@ -1,3 +1,10 @@
+# 2.1.31
+
+* Removed the unneeded retry from the GetRecordsCommand
+* Moved the Form notification step to the UISteps class
+* Moved target from seleniumcontext to crmcontext as it isn't Browser only to check targets.
+* Fixed an issue where Date only fields were wrongjly converted
+
 # 2.1.30
 
 * Added new step that asserts form notifications. You check the message and type of form notification
