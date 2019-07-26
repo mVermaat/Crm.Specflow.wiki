@@ -1,15 +1,35 @@
 # Setting up the SpecFlow project
 
-For installation of SpecFlow and basic setup, please read [this](https://specflow.org/getting-started/)
+The first step is to install SpecFlow. To do that you need to add the SpecFlow extension to visual studio. After doing that you are ready to setup your solution.
 
-# Default.srprofile
+## Creating your solution
+When creating a new solution, select the 'Unit Test Project (.NET framework)' project type. 
+
+ImageHere
+
+## Installing the NuGet packages
+You need to install the following nuget packages:
+
+* Vermaat.Crm.Specflow
+* SpecRun.SpecFlow.3-0-0
+* SpecFlow.Tools.MsBuild.Generation
+
+It's possible some of the dependent packages that have been installed do not have the latest version. Feel free to update any of them (Do not update the ActiveDirectory package).
+
+## Configuring the project
+First of all you can delete the UnitTest1.cs file, because you will write SpecFlow scenarios instead.
+
+### Default.srprofile
+You will need a Default.srprofile file. You can add them under the new items in the specflow tab
+
+ImageHere
 
 An additional setup step is setting the correct Targets and Transformation in the Default.srprofile. I recommend copy pasting the whole file from the [sample project](https://github.com/mVermaat/Crm.Specflow/blob/master/Vermaat.Crm.Specflow.Sample/Default.srprofile). The only element you should keep from your original file is the 'Settings' element with the projectname and projectid. You also need to manually add any additional assemblies in case you have your own assemblies for steps.
 
-# App.config
+### App.config
 
 For the app.config I recommend copy pasting the appsettings section from the [sample project](https://github.com/mVermaat/Crm.Specflow/blob/master/Vermaat.Crm.Specflow.Sample/app.config) into your app.config.
 
-# DefaultData.xml
+### DefaultData.xml
 
 This file need to exist for the test to run. You can copy paste it from the [sample project](https://github.com/mVermaat/Crm.Specflow/blob/master/Vermaat.Crm.Specflow.Sample/DefaultData.xml) and add your own data. The file can be empty. Also don't forget to set it to 'copy always' in the file's properties.
