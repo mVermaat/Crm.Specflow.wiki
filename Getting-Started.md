@@ -26,6 +26,8 @@ ImageHere
 
 An additional setup step is setting the correct Targets and Transformation in the Default.srprofile. I recommend copy pasting the whole file from the [sample project](https://github.com/mVermaat/Crm.Specflow/blob/master/Vermaat.Crm.Specflow.Sample/Default.srprofile). The only element you should keep from your original file is the 'Settings' element with the projectname and projectid. You also need to manually add any additional assemblies in case you have your own assemblies for steps.
 
+An important note is that the sample project is configured to retry for one time after a failure. If you set this to '0' and run tests from Visual Studio, the tests will disappear after a failure.
+
 ### App.config
 
 For the app.config I recommend copy pasting the appsettings section from the [sample project](https://github.com/mVermaat/Crm.Specflow/blob/master/Vermaat.Crm.Specflow.Sample/app.config) into your app.config.
