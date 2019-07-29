@@ -30,13 +30,11 @@ An important note is that the sample project is configured to retry for one time
 
 ### App.config
 
-For the app.config I recommend copy pasting the appsettings section from the [sample project](https://github.com/mVermaat/Crm.Specflow/blob/master/Vermaat.Crm.Specflow.Sample/app.config) into your app.config.
-
-Todo: ConfigSection & Specflow section
+For the app.config I recommend copy pasting the appsettings, ConfigSection & Specflow sections from the [sample project](https://github.com/mVermaat/Crm.Specflow/blob/master/Vermaat.Crm.Specflow.Sample/app.config) into your app.config.
 
 ### DefaultData.xml
 
 This file need to exist for the test to run. You can copy paste it from the [sample project](https://github.com/mVermaat/Crm.Specflow/blob/master/Vermaat.Crm.Specflow.Sample/DefaultData.xml) and add your own data. The file can be empty. Also don't forget to set it to 'copy always' in the file's properties.
 
 # Creating test scenarios
-After all the above steps, you are ready to create scenarios. See the 'Writing Features' page for more information regarding writing scenarios.
+After all the above steps, you are ready to create scenarios. See the [Writing Features](https://github.com/mVermaat/Crm.Specflow/wiki/Writing-Features) page for more information regarding writing scenarios.
