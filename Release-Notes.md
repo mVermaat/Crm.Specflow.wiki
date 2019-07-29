@@ -1,3 +1,11 @@
+# 2.1.33
+
+* Made the BrowserOptionHelper public
+
+# 2.1.32
+
+* Made the UCIApp public so you can create your own EasyRepro functions
+
 # 2.1.31
 
 * Removed the unneeded retry from the GetRecordsCommand
