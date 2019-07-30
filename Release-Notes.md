@@ -1,3 +1,11 @@
+# 2.1.34
+
+* Refactoring for UISteps. Some fields were made readonly
+* Refactoring for CommandProcessor. Removed unneeded fields
+* Changed Exceptions to TestExecutionExceptions. All these exceptions have a specific error code (int). The error codes can be found in the GlobalTestingContext. You can manually add your own error messages in a BeforeTestRun hook.
+* Added a message for unable to login to CRM
+* Navigating for records will check for a JavaScript error after the form is loaded and throws an exception if one is found
+
 # 2.1.33
 
 * Made the BrowserOptionHelper public
