@@ -1,3 +1,8 @@
+# 2.1.36
+
+* Added 'AdminConnection' to the connectionmanager class. This connection is the one from the appsettings.config
+* Did some minor refactoring
+
 # 2.1.35
 
 * Opening records now require a 'OpenFormOptions' parameter. You can set different options to change the behavior of opening a URL. You can set the ID of the record to open, a parent record and/or a formid. Similar to Xrm.Navigation.OpenForm JavaScript function.
