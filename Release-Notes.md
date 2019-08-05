@@ -1,3 +1,7 @@
+# 2.1.37
+
+* Fixed an issue the HelperMethods refered to the web UI DLL instead of UCI causing forms to fail to load
+
 # 2.1.36
 
 * Added 'AdminConnection' to the connectionmanager class. This connection is the one from the appsettings.config
