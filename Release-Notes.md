@@ -1,10 +1,14 @@
-# 2.1.40
+# 2.1.41
 
 * Downgraded chromedriver from 76 to 75, because hosted DevOps agents are still on 75
 
-# 2.1.39
+# 2.1.40
 
 * Fixed an issue where the form load got into timeout if the first tab is hidden
+
+# 2.1.39
+
+* Added support for multiline text fields via the UI
 
 # 2.1.38
 
