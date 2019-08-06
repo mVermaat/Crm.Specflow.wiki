@@ -1,3 +1,7 @@
+# 2.1.38
+
+* Fixed an issue where DateTime and DateOnly fields weren't properly parsed and put into the UI for some formats. Now all formats are parsed properly.
+
 # 2.1.37
 
 * Fixed an issue the HelperMethods refered to the web UI DLL instead of UCI causing forms to fail to load
