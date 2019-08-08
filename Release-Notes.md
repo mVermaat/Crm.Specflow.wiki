@@ -1,3 +1,7 @@
+# 2.1.42
+
+* AssertHelper.HasProperties will now check for all errors before failing, instead of failing on the first. This method is used in the '{alias} has the following values' step.
+
 # 2.1.41
 
 * Downgraded chromedriver from 76 to 75, because hosted DevOps agents are still on 75
