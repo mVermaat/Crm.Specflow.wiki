@@ -1,3 +1,7 @@
+# 2.1.43
+
+* Fixed an issue lookups with special characters didn't get set properly via the UI
+
 # 2.1.42
 
 * AssertHelper.HasProperties will now check for all errors before failing, instead of failing on the first. This method is used in the '{alias} has the following values' step.
