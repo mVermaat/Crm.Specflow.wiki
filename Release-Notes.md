@@ -1,3 +1,9 @@
+# 2.1.44
+
+* Added LastException to CommandProcessor
+* Added step to check for error messages
+* Adding tag '@ExpectedError' will cause some exceptions to not stop the test
+
 # 2.1.43
 
 * Fixed an issue lookups with special characters didn't get set properly via the UI
