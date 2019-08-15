@@ -125,3 +125,6 @@ Checks if the supplied alias has a set of form notifications. Supply the form no
 | Message | Level |
 | ------- | ----- |
 | Here you put the message as displayed in the notification. It isn't case sensitive. | Information, Warning, Error |
+
+### the following error message appears: '{ErrorMessage}'
+Asserts if the message in the error dialog equals the supplied error message.
