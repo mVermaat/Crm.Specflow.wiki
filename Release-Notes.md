@@ -1,3 +1,8 @@
+# 2.2.1
+
+* Added testmode flag in open record
+* Update to .NET 4.6.2
+
 # 2.1.46
 
 * Fixed an issue with converting quotes to sales orders.
