@@ -1,3 +1,7 @@
+# 2.1.46
+
+* Fixed an issue with converting quotes to sales orders.
+
 # 2.1.45
 
 * No longer need to click to open a specific app. Instead the app ID will be retrieved via the API. Reduces errors and improved performance.
