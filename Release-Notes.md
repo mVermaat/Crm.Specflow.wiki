@@ -1,3 +1,9 @@
+# 2.2.2
+
+* Fixed an issue where the click would get intercepted when setting value of a field. This only happened if there was a need to scroll upwards
+* Added extra logging during the cleanup step after a test scenario
+* A screenshot and a snapshot of the HTML will be taken when a test fails and placed in the TestResults directory.
+
 # 2.2.1
 
 * Added testmode flag in open record
