@@ -1,4 +1,4 @@
-# 2.2.3
+# 2.2.6
 
 * Fixed an issue when DateTime fields still had click intercepts
 * Fixed an issue where DateTime fields sometimes didn't have the first character set in the field
