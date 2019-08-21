@@ -1,3 +1,9 @@
+# 2.2.3
+
+* Fixed an issue when DateTime fields still had click intercepts
+* Fixed an issue where DatTime fields sometimes didn't have the first character set in the field
+* Added two additional browser defaults: UCITestMode & StartMaximized are both defaulted to true
+
 # 2.2.2
 
 * Fixed an issue where the click would get intercepted when setting value of a field. This only happened if there was a need to scroll upwards
