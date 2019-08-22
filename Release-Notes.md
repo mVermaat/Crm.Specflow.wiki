@@ -1,5 +1,9 @@
 # 2.2.6
 
+* When setting DateTime fields, it will no longer use the header instead of the field on the form
+
+# 2.2.5
+
 * Fixed an issue when DateTime fields still had click intercepts
 * Fixed an issue where DateTime fields sometimes didn't have the first character set in the field
 * Added two additional browser defaults: UCITestMode & StartMaximized are both defaulted to true
