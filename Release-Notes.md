@@ -1,3 +1,7 @@
+# 2.2.7
+
+* Added an option to create your own command bar actions.
+
 # 2.2.6
 
 * When setting DateTime fields, it will no longer use the header instead of the field on the form
