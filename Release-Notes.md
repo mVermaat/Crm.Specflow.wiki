@@ -1,3 +1,7 @@
+# 2.2.8
+
+* Added an option to create your own error messages
+
 # 2.2.7
 
 * Added an option to create your own command bar actions.
