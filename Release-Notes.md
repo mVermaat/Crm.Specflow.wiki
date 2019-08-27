@@ -1,3 +1,7 @@
+# 2.2.9
+
+* Added double & bigint as number datatypes for setting UI values
+
 # 2.2.8
 
 * Added an option to create your own error messages
