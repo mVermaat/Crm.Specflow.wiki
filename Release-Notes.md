@@ -1,3 +1,7 @@
+# 2.2.10
+
+* Added additional options to wait for when calling the WaitForFormLoad
+
 # 2.2.9
 
 * Added double & bigint as number datatypes for setting UI values
