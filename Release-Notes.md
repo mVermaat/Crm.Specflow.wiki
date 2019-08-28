@@ -1,6 +1,6 @@
 # 2.2.11
 
-* Fixed an issue where form loads still didn't always complete corretly.
+* Fixed an issue where form loads still didn't always complete corretly
 * Added flexibility for project specific evaluations
 
 # 2.2.10
