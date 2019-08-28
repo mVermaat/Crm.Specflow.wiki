@@ -1,3 +1,8 @@
+# 2.2.11
+
+* Fixed an issue where form loads still didn't always complete corretly.
+* Added flexibility for project specific evaluations
+
 # 2.2.10
 
 * Added additional options to wait for when calling the WaitForFormLoad
