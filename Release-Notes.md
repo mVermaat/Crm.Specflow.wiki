@@ -1,3 +1,7 @@
+# 2.2.12
+
+* Added a step to assign an alias to a lookup value
+
 # 2.2.11
 
 * Fixed an issue where form loads still didn't always complete correctly
