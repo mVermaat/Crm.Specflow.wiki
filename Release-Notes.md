@@ -1,3 +1,8 @@
+# 2.2.13
+
+* Added parameter to alias cache addition to set if the added record will be deleted on cleanup (default true)
+* Setting retrieve steps to no longer delete aliased records on cleanup
+
 # 2.2.12
 
 * Added a step to assign an alias to a lookup value
