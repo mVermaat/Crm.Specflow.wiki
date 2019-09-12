@@ -1,3 +1,7 @@
+# 2.2.16
+
+* No longer delete records that aren't created by SpecFlow
+
 # 2.2.13
 
 * Added parameter to alias cache addition to set if the added record will be deleted on cleanup (default true)
