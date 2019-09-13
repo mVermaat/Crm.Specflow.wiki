@@ -91,6 +91,11 @@ Qualifies a lead. Creates a contact, account and/or opportunity. You can specify
 |------|------|------|
 | true/false | true/false | true/false | 
 
+# When
+
+### the opportunity {alias} is closed with the following values
+Closes the opportunity with the supplied values. In the table you need to at least add the 'Status Reason' field.
+
 # Quote Steps
 
 ## When 
@@ -117,7 +122,7 @@ Checks the state of fields on the form of the specified alias. You can specify t
 
 | Property | State |
 | -------- | -------- |
-| fieldname | required, optional, recommended, locked, unlocked, visible, invisible |
+| fieldname | required, optional, recommended, locked, unlocked, visible, invisible, not on form |
 
 ### {alias} has the following form notifications
 Checks if the supplied alias has a set of form notifications. Supply the form notifications like the table below
