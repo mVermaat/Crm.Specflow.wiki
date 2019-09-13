@@ -1,3 +1,8 @@
+# 2.2.17
+
+* Added a step to close opportunities
+* Added the form state 'not on form'
+
 # 2.2.16
 
 * No longer delete records that aren't created by SpecFlow
