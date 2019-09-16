@@ -1,3 +1,7 @@
+# 2.2.18
+
+* Added new step for form notications on current form
+
 # 2.2.17
 
 * Added a step to close opportunities
