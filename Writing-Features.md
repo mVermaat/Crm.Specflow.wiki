@@ -42,5 +42,5 @@ When using tables in specflow, you have the option to add formulas as the value 
 
 | Formula | Description |
 | --- | --- |
-| Today() | Today's date at midnight |
 | Now() | Current timestamp |
+| Today() | Today's date at midnight |
