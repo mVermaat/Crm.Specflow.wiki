@@ -91,7 +91,9 @@ Qualifies a lead. Creates a contact, account and/or opportunity. You can specify
 |------|------|------|
 | true/false | true/false | true/false | 
 
-# When
+# Opportunity Steps
+
+## When
 
 ### the opportunity {alias} is closed with the following values
 Closes the opportunity with the supplied values. In the table you need to at least add the 'Status Reason' field.
