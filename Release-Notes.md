@@ -1,3 +1,9 @@
+# 2.2.22
+
+* Added steps for opportunity close
+* Added functionality to use formulas in tables
+* Added new step to check ribbon availability
+
 # 2.2.18
 
 * Added new step for form notications on current form
