@@ -124,6 +124,13 @@ Checks the state of fields on the form of the specified alias. You can specify t
 | -------- | -------- |
 | fieldname | required, optional, recommended, locked, unlocked, visible, invisible, not on form |
 
+### {alias}'s form has the following ribbon state
+Checks the state of ribbon items on the form of the specified alias. You can specify the table like below.
+
+| Property | State |
+| -------- | -------- |
+| fieldname | visible, invisible |
+
 ### {alias} has the following form notifications
 Checks if the supplied alias has a set of form notifications. Supply the form notifications like the table below
 
