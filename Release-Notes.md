@@ -1,3 +1,8 @@
+# 2.2.25
+
+* Updated EasyRepro - added driverspath to avoid driver path issue
+* Fixed an error when trying to expand form notifications that are already expanded
+
 # 2.2.24
 
 * Fixed an issue where trying to open a nonexisting tab resulted in a nullreference. This only happened if the screen was big enough to not have the ... option for more tabs.
