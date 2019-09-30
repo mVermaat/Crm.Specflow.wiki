@@ -1,4 +1,4 @@
-# 2.2.23
+# 2.2.24
 
 * Fixed an issue where trying to open a nonexisting tab resulted in a nullreference. This only happened if the screen was big enough to not have the ... option for more tabs.
 
