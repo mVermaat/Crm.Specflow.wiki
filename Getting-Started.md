@@ -32,6 +32,19 @@ An important note is that the sample project is configured to retry for one time
 
 For the app.config I recommend copy pasting the appsettings, ConfigSection & Specflow sections from the [sample project](https://github.com/mVermaat/Crm.Specflow/blob/master/Vermaat.Crm.Specflow.Sample/app.config) into your app.config.
 
+| Setting | Description |
+| --- | --- |
+| AppName | Name of the model driven app you will use for your tests. You can set this at runtime with using a BeforeScenario specflow hook. |
+| AuthType | Authentication type for the API connection |
+| ClientSettingsProvider.ServiceUri | Part of a nuget package, leave as is |
+| DateFormat | Format for Date only values in your features |
+| DateTimeFormat | Format for DateTime values in your features |
+| DefaultDataFile | Name of the XML file used to supply default values |
+| LanguageCode | Languagecode you will use for your tests |
+| Target | Leave empty, this will be filled at runtime |
+| UCIOnly | Set to true if you have the 'Use the new Unified Interface Only' setting enabled |
+| Url | URL to the Dynamics environment |
+
 ### DefaultData.xml
 
 This file need to exist for the test to run. You can copy paste it from the [sample project](https://github.com/mVermaat/Crm.Specflow/blob/master/Vermaat.Crm.Specflow.Sample/DefaultData.xml) and add your own data. The file can be empty. Also don't forget to set it to 'copy always' in the file's properties.
