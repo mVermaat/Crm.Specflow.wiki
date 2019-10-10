@@ -1,3 +1,7 @@
+# 2.2.26
+
+* Fixed an issue with taking screenshots when the scenario has a : in its name.
+
 # 2.2.25
 
 * Updated EasyRepro - added driverspath to avoid driver path issue
