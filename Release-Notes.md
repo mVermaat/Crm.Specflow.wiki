@@ -1,3 +1,7 @@
+# 2.2.28
+
+* Fixed a bug where the read-only flag wasn't asserted propertly due a html change
+
 # 2.2.27
 
 * Screenshots will only be taken if the user is logged in.
