@@ -1,3 +1,7 @@
+# 2.2.27
+
+* Screenshots will only be taken if the user is logged in.
+
 # 2.2.26
 
 * Fixed an issue with taking screenshots when the scenario has a : in its name.
