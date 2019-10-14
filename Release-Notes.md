@@ -1,4 +1,4 @@
-# 2.2.29
+# 2.2.30
 
 * Opportunity close should now throw an error if a business process error appears. Can be supressed by @ExpectedError
 
