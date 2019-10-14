@@ -1,3 +1,7 @@
+# 2.2.29
+
+* Opportunity close should now throw an error if a business process error appears. Can be supressed by @ExpectedError
+
 # 2.2.28
 
 * Fixed a bug where the read-only flag wasn't asserted propertly due a html change
