@@ -1,3 +1,7 @@
+# 2.2.32
+
+* Replaced a deprecated selenium component
+
 # 2.2.31
 
 * Opportunity close should now throw an error if a business process error appears. Can be supressed by @ExpectedError
