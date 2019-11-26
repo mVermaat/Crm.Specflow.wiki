@@ -1,3 +1,7 @@
+# 2.2.34
+
+* Added wait until a subgrid is available instead of crashed if it isn't finished loading
+
 # 2.2.32
 
 * Replaced a deprecated selenium component
