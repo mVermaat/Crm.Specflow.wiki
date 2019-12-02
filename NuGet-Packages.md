@@ -1,5 +1,5 @@
 # Vermaat.Crm.Specflow 
-_Branch: master_
+_Branch: master & Prerelease_
 
 _URL: https://www.nuget.org/packages/Vermaat.Crm.Specflow_
 
