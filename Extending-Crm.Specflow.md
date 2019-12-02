@@ -39,10 +39,13 @@ The steps that have a 'Table' parameter will go through the 'ConvertTable' metho
 4. (After last row) OnTableProcessed
 
 # Role based implementation
-To implement multiple users, you can call the GlobalTestingContext.ConnectionManager.SetCurrentConnection & GlobalTestingContext.ConnectionManager.SetAdminConnection. These methods are called by the framework before every scenario and set to the default.
+To implement multiple users, you can call the GlobalTestingContext.ConnectionManager.SetCurrentConnection & GlobalTestingContext.ConnectionManager.SetAdminConnection. These methods are called before every scenario and set to the default.
 
 # Formulas
 This is currently in development
 
 # Using hooks to set the model app at runtime
 At the start of each scenario the app is defaulted to the value is the app.config (Key = AppName). You can change the app via the 'SeleniumTestingContext.CurrentApp' property. In example you can create a hook that runs BeforeScenario to change the app based on tags.
+
+# Error Codes
+All custom exceptions that are thrown are of type 'TestExecutionException' All of these exceptions have an error code. You can add your own error codes via the 'ErrorCodes.AddError' method. This class uses the 'String.Format' method, so you can add parameters that way.
