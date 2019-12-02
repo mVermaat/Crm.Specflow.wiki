@@ -17,6 +17,9 @@ Same as step above. Added for grammar purposes.
 ### {alias} has the process stage {stageName}
 A record with a specified alias will be moved to a specific stage in the business process flow. The record must be in a state where the specified stage is in the current active path of the business process flow.
 
+### that {alias}'s {lookupfield} is named {lookupAlias}
+This step will give an alias to a specific record's lookup. In example _"Given that TestOpportunity's Price List is named TestPriceList"_ will give the alias 'TestPriceList' to the price list of the opportunity that has 'TestOpportunity' as alias.
+
 ## When
 
 ### a {entityname} named {alias} is created with the following values
@@ -79,6 +82,9 @@ Same as step above. Added for grammar purposes.
 
 ### {alias} has the following connected records of type {relatedEntityName}
 Verifies if a set of records are connected via a NN relationship to the record of the specified alias. There records are of entity type 'relatedEntityName'. Supply a table with the header 'Value'.
+
+### {alias}'s {lookupfield} is named {lookupAlias}
+This step will give an alias to a specific record's lookup. In example _"Given that TestOpportunity's Price List is named TestPriceList"_ will give the alias 'TestPriceList' to the price list of the opportunity that has 'TestOpportunity' as alias.
 
 # Lead Steps
 
