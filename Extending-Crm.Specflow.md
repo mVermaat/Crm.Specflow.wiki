@@ -31,10 +31,18 @@ If you write your own steps, it is recommended to create your actions as command
 | BrowserOnlyCommand | Exception | Runs via UI | 
 
 # Modifying the table at runtime
+The steps that have a 'Table' parameter will go through the 'ConvertTable' method in the TableBuilder. You can find the instance in the CrmContext. This TableConverter has 4 events you can register to. It will call the events in the following order:
+
+1. (Before first row) OnTableProcessed
+2. (Per Row) OnRowProcessing
+3. (Per row) OnRowProcessed
+4. (After last row) OnTableProcessed
 
 # Role based implementation
+To implement multiple users, you can call the GlobalTestingContext.ConnectionManager.SetCurrentConnection & GlobalTestingContext.ConnectionManager.SetAdminConnection. These methods are called by the framework before every scenario and set to the default.
 
 # Formulas
+This is currently in development
 
 # Using hooks to set the model app at runtime
-
+At the start of each scenario the app is defaulted to the value is the app.config (Key = AppName). You can change the app via the 'SeleniumTestingContext.CurrentApp' property. In example you can create a hook that runs BeforeScenario to change the app based on tags.
