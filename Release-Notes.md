@@ -3,7 +3,9 @@ Welcome to the release notes. Any time some new functionality is being added to 
 # 2.3
 
 ## Prerelease
-None
+
+* Added the ability to connect with a client ID & Secret
+* Package deployment removed and added YAML pipeline and extracted solution
 
 ## Stable
 Not available yet
