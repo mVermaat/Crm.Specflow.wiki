@@ -6,6 +6,10 @@ Welcome to the release notes. Any time some new functionality is being added to 
 
 * Added the ability to connect with a client ID & Secret
 * Package deployment removed and replaced with a YAML pipeline & extracted solution
+* Updated setting date(time) fields after Dynamics 365 Update
+* Date Time fields are set correctly for all timezones
+* Fixed an issue where duplicate detection wasn't properly ignored and threw an exception instead
+
 
 ## Stable
 
