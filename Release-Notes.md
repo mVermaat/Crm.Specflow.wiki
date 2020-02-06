@@ -2,22 +2,7 @@ Welcome to the release notes. Any time some new functionality is being added to 
 
 # 2.3
 
-## Prerelease
-
-* [#8](https://github.com/mVermaat/Crm.Specflow/issues/8) Removed XPATH modifiers as they are correct now in EasyRepro
-* [#26](https://github.com/mVermaat/Crm.Specflow/issues/26) Removed temporary fix to select the correct tab. This is implemented by EasyRepro
-* [#35](https://github.com/mVermaat/Crm.Specflow/pull/35) Added the ability to connect with a client ID & Secret
-* [#38](https://github.com/mVermaat/Crm.Specflow/issues/38) Temporary modification for DateTime.
-* [#39](https://github.com/mVermaat/Crm.Specflow/issues/39) Package deployment removed and replaced with a YAML pipeline & extracted solution
-* [#40](https://github.com/mVermaat/Crm.Specflow/issues/40) Date Time fields are set correctly for all timezones
-* [#41](https://github.com/mVermaat/Crm.Specflow/issues/41) Fixed an issue where duplicate detection wasn't properly ignored and threw an exception instead
-
-
-
-## Stable
-
-* [#8](https://github.com/mVermaat/Crm.Specflow/issues/8) Removed XPATH modifiers as they are correct now in EasyRepro
-* [#39](https://github.com/mVermaat/Crm.Specflow/issues/39) Package deployment removed and replaced with a YAML pipeline & extracted solution
+Starting from 2.3, release notes can be found in github's milestones
 
 # 2.2
 
