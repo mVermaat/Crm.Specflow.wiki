@@ -16,8 +16,8 @@ Welcome to the release notes. Any time some new functionality is being added to 
 
 ## Stable
 
-* Added the ability to connect with a client ID & Secret
-* Package deployment removed and added YAML pipeline and extracted solution
+* [#8](https://github.com/mVermaat/Crm.Specflow/issues/8) Removed XPATH modifiers as they are correct now in EasyRepro
+* [#39](https://github.com/mVermaat/Crm.Specflow/issues/39) Package deployment removed and replaced with a YAML pipeline & extracted solution
 
 # 2.2
 
