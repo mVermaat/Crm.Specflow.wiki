@@ -37,8 +37,8 @@ For the app.config I recommend copy pasting the appsettings, ConfigSection & Spe
 | AppName | Name of the model driven app you will use for your tests. You can set this at runtime with using a BeforeScenario specflow hook. |
 | AuthType | Authentication type for the API connection |
 | ClientSettingsProvider.ServiceUri | Part of a nuget package, leave as is |
-| DateFormat | Format for Date only values in your features |
-| DateTimeFormat | Format for DateTime values in your features |
+| DateFormat | Format for Date values in your features |
+| TimeFormat | Format for Time values in your features |
 | DefaultDataFile | Name of the XML file used to supply default values |
 | LanguageCode | Languagecode you will use for your tests |
 | Target | Leave empty, this will be filled at runtime |
