@@ -42,7 +42,6 @@ For the app.config I recommend copy pasting the appsettings, ConfigSection & Spe
 | DefaultDataFile | Name of the XML file used to supply default values |
 | LanguageCode | Languagecode you will use for your tests |
 | Target | Leave empty, this will be filled at runtime |
-| UCIOnly | Set to true if you have the 'Use the new Unified Interface Only' setting enabled |
 | Url | URL to the Dynamics environment |
 | Username | Username for the admin connection. You can set this at runtime with using a BeforeScenario specflow hook. |
 | Password | Password for the admin connection. You can set this at runtime with using a BeforeScenario specflow hook. |
