@@ -45,6 +45,7 @@ For the app.config I recommend copy pasting the appsettings, ConfigSection & Spe
 | Url | URL to the Dynamics environment |
 | Username | Username for the admin connection. You can set this at runtime with using a BeforeScenario specflow hook. |
 | Password | Password for the admin connection. You can set this at runtime with using a BeforeScenario specflow hook. |
+| AsyncJobTimeoutInSeconds | Maximum amount of seconds a test waits for asynchronous process to complete |
 
 ### DefaultData.xml
 
