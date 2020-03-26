@@ -1,9 +1,16 @@
 # Vermaat.Crm.Specflow 
-_Branch: master & Prerelease_
+_Branch: master
 
 _URL: https://www.nuget.org/packages/Vermaat.Crm.Specflow_
 
 This is the main package for this project. It is made for the unified interface.
+
+# Vermaat.Crm.Specflow.Expressions
+_Branch: master
+
+_URL: https://www.nuget.org/packages/Vermaat.Crm.Specflow.Expressions_
+
+Adds formulas to SpecFlow features.
 
 # Vermaat.Crm.Specflow.Legacy
 _Branch: legacy_
