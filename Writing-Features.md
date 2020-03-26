@@ -38,9 +38,8 @@ When working with DateTime fields in Dynamics, the SpecFlow project assumes the 
 When you want to do negative testing, you don't want your test to fail on some exceptions. When you add the @ExpectedError tag to your scenario, then some exceptions will be ignored in your 'When' steps. Currently the 'Save Failed' exception will be ignored. 
 
 # Formulas
-When using tables in specflow, you have the option to add formulas as the value of a field. To define a formula, start with the '=' character.
+When using tables in specflow, you have the option to add formulas as the value of a field. To define a formula, start with the '=' character. You need to have added the 'Vermaat.Crm.Specflow.Expressions' nuget package for this to work.
 
 | Formula | Description |
 | --- | --- |
-| Now() | Current timestamp |
 | Today() | Today's date at midnight |
