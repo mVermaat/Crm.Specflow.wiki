@@ -42,7 +42,7 @@ The steps that have a 'Table' parameter will go through the 'ConvertTable' metho
 To implement multiple users, you can call the GlobalTestingContext.ConnectionManager.SetCurrentConnection & GlobalTestingContext.ConnectionManager.SetAdminConnection. These methods are called before every scenario and set to the default.
 
 # Formulas
-This is currently in development
+Install the Vermaat.Crm.Specflow.Expressions package and you are good to go. As a value you can now write '={expression}'. To add new expressions, you can get the 'FormulaContext' and call the 'AddFunctionType'.
 
 # Using hooks to set the model app at runtime
 At the start of each scenario the app is defaulted to the value is the app.config (Key = AppName). You can change the app via the 'SeleniumTestingContext.CurrentApp' property. In example you can create a hook that runs BeforeScenario to change the app based on tags.
