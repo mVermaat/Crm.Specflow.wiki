@@ -1,1 +1,1 @@
-Browser support is based on the EasyRepro package (https://github.com/Microsoft/EasyRepro). Read their site for more information.
+Currently I support Google Chrome & Firefox. Internet Explorer & Edge are supported by EasyRepro, however my steps aren't tested on these browsers.
