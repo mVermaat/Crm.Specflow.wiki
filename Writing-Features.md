@@ -26,6 +26,15 @@ Every step will execute 1 or more commands. There are 3 types of commands. Below
 | BrowserCommand | Runs via API | Runs via UI |
 | BrowserOnlyCommand | Exception | Runs via UI | 
 
+## Command Actions
+You can overrule the above behavior by using a tag on your tests. It's technically possible to add multiple of these tags, however doing so will create unpredicatable results.
+
+| Command | ForceAPI | PreferApi | ForceBrowser | PreferBrowser |
+| ------- | ------- | ------- | ------- | ------- |
+| APIOnlyCommand | Runs via API | Runs via API | Exception |  Runs via API |
+| BrowserCommand | Exception | Runs via API | Runs via Browser | Runs via Browser |
+| BrowserOnlyCommand | Exception | Runs via UI | Runs via Browser | Runs via Browser |
+
 # Using Display Names vs Logical Name
 In steps that refer to arributes, you can use Display Names instead of logical names. This will make your test scenarios more readable. There are a couple of limitations and considerations. 
 
