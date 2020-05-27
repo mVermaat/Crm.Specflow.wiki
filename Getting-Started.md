@@ -47,6 +47,17 @@ For the app.config I recommend copy pasting the appsettings, ConfigSection & Spe
 | Password | Password for the admin connection. You can set this at runtime with using a BeforeScenario specflow hook. |
 | AsyncJobTimeoutInSeconds | Maximum amount of seconds a test waits for asynchronous process to complete |
 
+In the sample project you also see a reference to a file named 'appsettings.config'. This is a file that is not checked in, that contains the credentials, url and authtype. This is a simple way to make sure your credentials stay somewhat safe. It's by far a perfect solution as the credentials will still be saved plain text on your harddrive, but a nice solution for the little effort it takes.
+
+````
+<appSettings>
+  <add key="Username" value="" />
+  <add key="Password" value="" />
+  <add key="Url" value="" />
+  <add key="AuthType" value="" />
+</appSettings>
+````
+
 ### DefaultData.xml
 
 This file need to exist for the test to run. You can copy paste it from the [sample project](https://github.com/mVermaat/Crm.Specflow/blob/master/Vermaat.Crm.Specflow.Sample/DefaultData.xml) and add your own data. The file can be empty. Also don't forget to set it to 'copy always' in the file's properties.
