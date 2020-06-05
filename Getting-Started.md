@@ -46,6 +46,7 @@ For the app.config I recommend copy pasting the appsettings, ConfigSection & Spe
 | Username | Username for the admin connection. You can set this at runtime with using a BeforeScenario specflow hook. |
 | Password | Password for the admin connection. You can set this at runtime with using a BeforeScenario specflow hook. |
 | AsyncJobTimeoutInSeconds | Maximum amount of seconds a test waits for asynchronous process to complete |
+| LoginType | This specifies the way the default login works. See [LoginTypes](https://github.com/DynamicHands/Crm.Specflow/wiki/Login#logintypes) |
 
 In the sample project you also see a reference to a file named 'appsettings.config'. This is a file that is not checked in, that contains the credentials, url and authtype. This is a simple way to make sure your credentials stay somewhat safe. It's by far a perfect solution as the credentials will still be saved plain text on your harddrive, but a nice solution for the little effort it takes.
 
