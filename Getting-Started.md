@@ -13,6 +13,7 @@ You need to install the following nuget packages:
 * Vermaat.Crm.Specflow
 * SpecRun.SpecFlow.3-0-0 (there may be a newer version available)
 * SpecFlow.Tools.MsBuild.Generation
+* Selenium.Chrome.WebDriver (or a webdriver for another browser you want to use)
 
 It's possible some of the dependent packages that have been installed do not have the latest version. Feel free to update any of them (Do not update the ActiveDirectory package).
 
