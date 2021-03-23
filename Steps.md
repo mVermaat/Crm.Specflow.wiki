@@ -20,6 +20,12 @@ A record with a specified alias will be moved to a specific stage in the busines
 ### that {alias}'s {lookupfield} is named {lookupAlias}
 This step will give an alias to a specific record's lookup. In example _"Given that TestOpportunity's Price List is named TestPriceList"_ will give the alias 'TestPriceList' to the price list of the opportunity that has 'TestOpportunity' as alias.
 
+### a related {entityName) from {parentAlias} named {childAlias} with the following values
+Creates a child record, like creating a record from a associated view. This will take the data mappings into account. It will not use default values.
+
+### an related {entityName) from {parentAlias} named {childAlias} with the following values
+Same step as above. Added for grammar purposes.
+
 ## When
 
 ### a {entityname} named {alias} is created with the following values
@@ -59,6 +65,12 @@ Merge one record into another using the merge command available on Accounts, Con
 
 ### the following records of type {relatedEntityName} are connected to {alias}
 Connects a set of records to the specified alias. There records are of entity type 'relatedEntityName'. Supply a table with the header 'Value'
+
+### a related {entityName) from {parentAlias} named {childAlias} is created with the following values
+Creates a child record, like creating a record from a associated view. This will take the data mappings into account. It will not use default values.
+
+### an related {entityName) from {parentAlias} named {childAlias} is created with the following values
+Same step as above. Added for grammar purposes.
 
 ## Then
 
