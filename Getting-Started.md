@@ -3,7 +3,7 @@
 The first step is to install SpecFlow. To do that you need to add the SpecFlow extension to visual studio. After doing that you are ready to setup your solution.
 
 ## Creating your solution
-When creating a new solution, select the 'Unit Test Project (.NET framework)' project type. 
+When creating a new solution, select the 'Unit Test Project (.NET core)' project type. After creating, update the .net framework to net462
 
 ImageHere
 
