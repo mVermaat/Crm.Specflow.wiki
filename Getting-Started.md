@@ -11,7 +11,7 @@ ImageHere
 You need to install the following nuget packages:
 
 * Vermaat.Crm.Specflow
-* SpecRun.SpecFlow.3-0-0 (there may be a newer version available)
+* SpecRun.SpecFlow
 * SpecFlow.Tools.MsBuild.Generation
 * Selenium.WebDriver.ChromeDriver (or a webdriver for another browser you want to use)
 
