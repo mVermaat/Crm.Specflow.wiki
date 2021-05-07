@@ -57,6 +57,8 @@ In the sample project you also see a reference to a file named 'appsettings.conf
   <add key="Password" value="" />
   <add key="Url" value="" />
   <add key="AuthType" value="" />
+  <add key="ClientId" value="" />
+  <add key="ClientSecret" value="" />
 </appSettings>
 ````
 
