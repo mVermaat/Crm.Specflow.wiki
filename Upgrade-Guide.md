@@ -1,4 +1,4 @@
-Use this page if you need to upgrade from 1 version from this framework to another.
+Use this page if you need to upgrade from 1 version from this framework to another. If you need to upgrade across multiple versions, you need to perform these upgrades in sequence. 
 
 # 3.2 to 3.3
 
