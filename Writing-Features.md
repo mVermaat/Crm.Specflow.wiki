@@ -40,8 +40,17 @@ In steps that refer to arributes, you can use Display Names instead of logical n
 
 First of all it will look at the display names of the language code that is specified in the app.config. It is also possible that an entity has multiple fields with the same display names, in that case you have to use the logical name. Finally it uses the display name of the field as configured on the entity customizations and not the custom label of the field on the form. 
 
+# Localization
+As stated above you can specify a langage code in the app.config to state the input langauge of SpecFlow. You should put the base language there of your environment. If you put any languagecode there that isn't the base language, you will need to make sure that everything that you test has a translation. 
+
+Aside from the input language you use in features, your user may have a different UI language. The framework checks the user settings of the user to find the UI language and will translate labels, option sets etc. to the UI language of the user. In this case it will fall back to the language in the app.config if there is no translation for that particular item.
+
+There are some aspects that need to be localized that isn't available in the metadata. For that part a [JSON file]() is used. The sample contains the dutch translations. All English defaults can be found [here](). If you want to use any non-english language, either as base language or UI language, you need to add the json file for your language and translate all items. You specify the relative path to the JSON file in the [app.config]()
+
+
 # DateTimes and globalization
 When working with DateTime fields in Dynamics, the SpecFlow project assumes the DateTime written in the SpecFlow features are written in the local time of the Dynamics User.
+
 
 # Expected Errors
 When you want to do negative testing, you don't want your test to fail on some exceptions. When you add the @ExpectedError tag to your scenario, then some exceptions will be ignored in your 'When' steps. Currently the 'Save Failed' exception will be ignored. 
