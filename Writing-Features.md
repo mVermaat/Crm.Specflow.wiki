@@ -47,6 +47,7 @@ Aside from the input language you use in features, your user may have a differen
 
 There are some aspects that need to be localized that isn't available in the metadata. For that part a [JSON file]() is used. The sample contains the dutch translations. All English defaults can be found [here](). If you want to use any non-english language, either as base language or UI language, you need to add the json file for your language and translate all items. You specify the relative path to the JSON file in the [app.config]()
 
+Easiest way to is to copy the [json file from the sample file](), remove the items specific to the sample project, the whole 1033 section and start from there with your own language. All items in the 1043 section above the comment regarding the sample specific messages are the ones you need to translate.
 
 # DateTimes and globalization
 When working with DateTime fields in Dynamics, the SpecFlow project assumes the DateTime written in the SpecFlow features are written in the local time of the Dynamics User.
