@@ -7,7 +7,7 @@ In the app.config you can specify different login types, depending what you need
 | ClientSecret | Logs in to the API via a client secret. This will only work for API tests |
 | Hybrid | This will login to the API via a client secret connection, but use a username/password connection for the browser. |
 
-# Logging in with extra users
+# Logging in with extra users (pre-release)
 You can login with other users by adding the ['Given'](xxx) step. Here you specify a profile you want to login with. Based on this profile it will look into the [users.json](xxx) file. In this file you specify which test user is connected to each profile. The password is stored in KeyVault.
 
 To connect to KeyVault you need to specify some details in your app.config (or appsettings.config):
