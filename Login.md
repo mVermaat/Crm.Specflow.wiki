@@ -8,7 +8,7 @@ In the app.config you can specify different login types, depending what you need
 | Hybrid | This will login to the API via a client secret connection, but use a username/password connection for the browser. |
 
 # Logging in with extra users (pre-release)
-You can login with other users by adding the ['Given'](xxx) step. Here you specify a profile you want to login with. Based on this profile it will look into the [users.json](https://github.com/DynamicHands/Crm.Specflow/blob/master/Vermaat.Crm.Specflow.Sample/Users.json) file. In this file you specify which test user is connected to each profile. The password is stored in KeyVault.
+You can login with other users by adding the ['Given'](https://github.com/DynamicHands/Crm.Specflow/wiki/Steps#a-logged-in-profile) step. Here you specify a profile you want to login with. Based on this profile it will look into the [users.json](https://github.com/DynamicHands/Crm.Specflow/blob/master/Vermaat.Crm.Specflow.Sample/Users.json) file. In this file you specify which test user is connected to each profile. The password is stored in KeyVault.
 
 To connect to KeyVault you need to specify some details in your app.config (or appsettings.config):
 
