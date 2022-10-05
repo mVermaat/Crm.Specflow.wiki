@@ -29,7 +29,7 @@ Same step as above. Added for grammar purposes.
 ### a logged in '{profile}'
 Logs in with a specific user and changes the connection from that point on to this user.
 
-## a logged in '{profile}' named {alias}
+### a logged in '{profile}' named {alias}
 Same as above. Next to that the user gets an alias for future use in the same scenario.
 
 ### a {entityname} named {alias} is created with the following values
