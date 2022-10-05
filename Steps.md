@@ -26,7 +26,11 @@ Creates a child record, like creating a record from a associated view. This will
 ### an related {entityName) from {parentAlias} named {childAlias} with the following values
 Same step as above. Added for grammar purposes.
 
-## When
+### a logged in '{profile}'
+Logs in with a specific user and changes the connection from that point on to this user.
+
+## a logged in '{profile}' named {alias}
+Same as above. Next to that the user gets an alias for future use in the same scenario.
 
 ### a {entityname} named {alias} is created with the following values
 This steps creates a new record of the specified entityname. After creating it, it will get the specified alias.
