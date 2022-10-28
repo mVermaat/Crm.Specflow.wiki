@@ -49,3 +49,6 @@ At the start of each scenario the app is defaulted to the value is the app.confi
 
 # Error Codes
 All custom exceptions that are thrown are of type 'TestExecutionException' All of these exceptions have an error code. You can add your own error codes via the 'ErrorCodes.AddError' method. This class uses the 'String.Format' method, so you can add parameters that way.
+
+# Selenium Commands
+Each piece of browser interaction will over time be done by Selenium Commands. Each command is for 1 specific function, like saving or clicking a ribbon button. These commands are created by a 'SeleniumCommandFactory'. You can override the methods if you want to change the command.
