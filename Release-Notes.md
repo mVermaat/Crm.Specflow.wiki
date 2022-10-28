@@ -1,5 +1,11 @@
 Welcome to the release notes. Any time some new functionality is being added to the package, it will be added to the top of the list of that version. If th latest version is a prerelease, any additional fixes/changes on top of the stable version are added in the prerelease section.
 
+# 3.4
+* Added MFA Support
+* Ribbon button no longer uses the alt text
+* Saving is now improved to reduce saving errors
+* SeleniumCommandFactory is added to the SeleniumTestingContext
+
 # 2.3
 
 Starting from 2.3, release notes can be found in github's milestones
