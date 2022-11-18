@@ -1,6 +1,7 @@
 Welcome to the release notes. Any time some new functionality is being added to the package, it will be added to the top of the list of that version. If the latest version is a prerelease, any additional fixes/changes on top of the stable version are added in the prerelease section.
 
 # 3.4
+* Fixed a timing issue where the item was seen as saved, as the change wasn't processed in the UI yet.
 * Added MFA Support
 * Ribbon button no longer uses the alt text
 * Saving is now improved to reduce saving errors
