@@ -1,6 +1,10 @@
 Welcome to the release notes. Any time some new functionality is being added to the package, it will be added to the top of the list of that version. If the latest version is a prerelease, any additional fixes/changes on top of the stable version are added in the prerelease section.
 
 # 3.4
+* Fixed an issue that verifying N:N relationship couldn't deal with empty expections and actual results
+* Add step variant: 'within ([0-9]+) seconds a ([^\s]+) named ([^\s]+) exists with the following values'
+* Added an option for redirectactions in case your organization has a custom login page
+* Replaced a deprectated Xrm.Page function by getting the ID of the current from the HTML form
 * Fixed a timing issue where the item was seen as saved, as the change wasn't processed in the UI yet.
 * Added MFA Support
 * Ribbon button no longer uses the alt text
