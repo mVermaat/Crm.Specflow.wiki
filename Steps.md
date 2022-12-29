@@ -84,10 +84,19 @@ Assertion that the business process flow stage of the record with the specified 
 ### {alias} has the following values
 Assertion that the record with the specified alias has its values like the specified table. Any fields not in the table will be ignored and will not to be asserted. As the alias specifies the record, any error messages will contain details of the actual value of that field.
 
+### within X seconds {alias} has the following values
+Same as above, but it will keep retrying for X seconds until it succeeds.
+
 ### a {entityName} exists with the following values
 Assertion that exactly 1 records exists that matches the specified table. Use the logicalname of the entity.
 
 ### an {entityName} exists with the following values
+Same as step above. Added for grammar purposes.
+
+### within X seconds a {entityName} exists with the following values
+Same as above, but it will keep retrying for X seconds until it succeeds.
+
+### within X seconds an {entityName} exists with the following values
 Same as step above. Added for grammar purposes.
 
 ### a {entityName} named {alias} exists with the following values
@@ -96,11 +105,29 @@ Assertion that exactly 1 records exists that matches the specified table. Use th
 ### an {entityName} named {alias} exists with the following values
 Same as step above. Added for grammar purposes.
 
+### within X seconds a {entityName} named {alias} exists with the following values
+Same as above, but it will keep retrying for X seconds until it succeeds.
+
+### within X seconds an {entityName} named {alias} exists with the following values
+Same as step above. Added for grammar purposes.
+
 ### {alias} has the following connected records of type {relatedEntityName}
 Verifies if a set of records are connected via a NN relationship to the record of the specified alias. There records are of entity type 'relatedEntityName'. Supply a table with the header 'Value'.
 
 ### {alias}'s {lookupfield} is named {lookupAlias}
 This step will give an alias to a specific record's lookup. In example _"Given that TestOpportunity's Price List is named TestPriceList"_ will give the alias 'TestPriceList' to the price list of the opportunity that has 'TestOpportunity' as alias.
+
+### no {entityName} exists with the following values
+Verifies that no record of that entity matching the supplied criteria exists.
+
+### within X seconds no {entityName} exists with the following values
+Same as above, but it will keep retrying for X seconds until it succeeds.
+
+### X {entityName} records exist with the following values
+Verifies X records exist of the specified entity matching the supplied criteria.
+
+### within X seconds Y {entityName} records exist with the following values
+Same as above, but it will keep retrying for X seconds until it succeeds.
 
 # Lead Steps
 
