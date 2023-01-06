@@ -82,13 +82,13 @@ Same step as above. Added for grammar purposes.
 Assertion that the business process flow stage of the record with the specified alias is equal to the specified stageName.
 
 ### {alias} has the following values
-Assertion that the record with the specified alias has its values like the specified table. Any fields not in the table will be ignored and will not to be asserted. As the alias specifies the record, any error messages will contain details of the actual value of that field.
+Assertion that the record with the specified alias has its values like the specified table. Any fields not in the table will be ignored and will not to be asserted. As the alias specifies the record, any error messages will contain details of the actual value of that field. Can optionally add a condition column. Conditions currently supported are: 'Equal', 'NotEqual', 'NotNull' and 'Regex'.
 
 ### within X seconds {alias} has the following values
 Same as above, but it will keep retrying for X seconds until it succeeds.
 
 ### a {entityName} exists with the following values
-Assertion that exactly 1 records exists that matches the specified table. Use the logicalname of the entity.
+Assertion that exactly 1 records exists that matches the specified table. Use the logicalname of the entity. Can optionally have a condition columns in case you want to test something else than equals. Supported conditions can be found [here](https://learn.microsoft.com/en-us/power-apps/developer/data-platform/webapi/reference/conditionoperator?view=dataverse-latest).
 
 ### an {entityName} exists with the following values
 Same as step above. Added for grammar purposes.
@@ -100,7 +100,7 @@ Same as above, but it will keep retrying for X seconds until it succeeds.
 Same as step above. Added for grammar purposes.
 
 ### a {entityName} named {alias} exists with the following values
-Assertion that exactly 1 records exists that matches the specified table. Use the logicalname of the entity. Additionally it will add the record to the cache, so that it can be referenced in future steps. This step is useful in case you need to do multiple assertions and the second record has a lookup to the first.
+Assertion that exactly 1 records exists that matches the specified table. Use the logicalname of the entity. Additionally it will add the record to the cache, so that it can be referenced in future steps. This step is useful in case you need to do multiple assertions and the second record has a lookup to the first. Can optionally have a condition columns in case you want to test something else than equals. Supported conditions can be found [here](https://learn.microsoft.com/en-us/power-apps/developer/data-platform/webapi/reference/conditionoperator?view=dataverse-latest).
 
 ### an {entityName} named {alias} exists with the following values
 Same as step above. Added for grammar purposes.
@@ -118,7 +118,7 @@ Verifies if a set of records are connected via a NN relationship to the record o
 This step will give an alias to a specific record's lookup. In example _"Given that TestOpportunity's Price List is named TestPriceList"_ will give the alias 'TestPriceList' to the price list of the opportunity that has 'TestOpportunity' as alias.
 
 ### no {entityName} exists with the following values
-Verifies that no record of that entity matching the supplied criteria exists.
+Verifies that no record of that entity matching the supplied criteria exists. Can optionally have a condition columns in case you want to test something else than equals. Supported conditions can be found [here](https://learn.microsoft.com/en-us/power-apps/developer/data-platform/webapi/reference/conditionoperator?view=dataverse-latest).
 
 ### within X seconds no {entityName} exists with the following values
 Same as above, but it will keep retrying for X seconds until it succeeds.
