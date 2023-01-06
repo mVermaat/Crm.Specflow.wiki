@@ -1,5 +1,9 @@
 Use this page if you need to upgrade from 1 version from this framework to another. If you need to upgrade across multiple versions, you need to perform these upgrades in sequence. 
 
+# 3.4 to 3.5
+* Some classes are now internal. If you run into a problem, please log an issue.
+* Forms are now parsed based on the FormXml. Please log an issue if a variation is missed.
+
 # 3.3 to 3.4
 
 * Ribbon commands now have the button name no longer include alt text. So you need to check the button texts you supply for your ribbon buttons and translations.
