@@ -1,5 +1,10 @@
 Welcome to the release notes. Any time some new functionality is being added to the package, it will be added to the top of the list of that version. If the latest version is a prerelease, any additional fixes/changes on top of the stable version are added in the prerelease section.
 
+# 3.5
+* Replaced collecting formdata (forminfo) via deprecated Xrm.Page command by parsing the FormXml from the SystemForm entity
+* Added possibility when testing form state to verify if a field is part of a specific section/tab
+* Added possiblity in the step 'Then {alias} has the following values' to add a condition column. Here you may specify a different comparison. Currently supporting Equal, NotNull and Regex. Regex is only for text columns. Omitting the column or a value for the row results in Equal.
+
 # 3.4
 * Fixed an issue that verifying N:N relationship couldn't deal with empty expections and actual results
 * Add step variant: 'within ([0-9]+) seconds a ([^\s]+) named ([^\s]+) exists with the following values'
