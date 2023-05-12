@@ -4,6 +4,14 @@ Welcome to the release notes. Any time some new functionality is being added to 
 * Replaced collecting formdata (forminfo) via deprecated Xrm.Page command by parsing the FormXml from the SystemForm entity
 * Added possibility when testing form state to verify if a field is part of a specific section/tab
 * Added possiblity in the step 'Then {alias} has the following values' to add a condition column. Here you may specify a different comparison. Currently supporting Equal, NotNull and Regex. Regex is only for text columns. Omitting the column or a value for the row results in Equal.
+* Fields appearing in Business Process Flows can now be filled in and the form state asserted.
+* LocalizedTexts fixed after Microsoft issue
+* Added missing assertion in ribbon state
+* Added option to set statuscode field via UI
+* Added step for localized form notifications based on an alias (Then {alias} has the following localized form notifications)
+* Fixed an issue with setting / getting environment variables missing the ID and always creating instead of updating
+* Added support to enter emailaddesses instead of only lookup values voor activity party columns
+* Added support to use ribbon items that are in flyout menus by seperating your ribbon item by a .
 
 # 3.4
 * Fixed an issue that verifying N:N relationship couldn't deal with empty expections and actual results
