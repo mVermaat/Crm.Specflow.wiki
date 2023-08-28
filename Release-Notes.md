@@ -1,6 +1,11 @@
 Welcome to the release notes. Any time some new functionality is being added to the package, it will be added to the top of the list of that version. If the latest version is a prerelease, any additional fixes/changes on top of the stable version are added in the prerelease section.
 
 # 3.5
+* Added new step to perform access checks with different profiles
+* Added check for missing permissions when opening records
+* Added automatic retry on 'StaleElementReferenceException' and 
+* Added formulas for 'CurrentDay' 'CurrentMonth' and 'CurrentYear' that return integers
+* Fixed an error when the formid couldn't be determined.
 * Added step 'Then the following localized error message appears: '(.*)'
 * Replaced collecting formdata (forminfo) via deprecated Xrm.Page command by parsing the FormXml from the SystemForm entity
 * Added possibility when testing form state to verify if a field is part of a specific section/tab
